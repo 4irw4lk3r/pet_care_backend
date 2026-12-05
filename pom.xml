@@ -24,7 +24,7 @@
 		<maven.compiler.target>${java.version}</maven.compiler.target>
         
         <mockito.version>2.24.0</mockito.version>
-		<mariadb-java-client.version>2.5.2</mariadb-java-client.version>
+		<mariadb-java-client.version>2.7.14</mariadb-java-client.version>
 		<junit-version>5.6.2</junit-version>
     </properties>
 
